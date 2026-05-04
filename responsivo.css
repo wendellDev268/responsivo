@@ -1,0 +1,165 @@
+*{
+    font-size: 2vh;
+margin: 0px;
+box-sizing: border-box;
+padding: 0;
+}
+:root{
+    --cor-fundo:rgb(232, 232, 232);
+    --fot-nav:rgb(125, 125, 125);
+}
+/* desktop*/
+@media (min-width:1024px){
+nav{
+    background-color:var(--fot-nav);
+        width:100%;
+        height: 20vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+}
+main{
+    background-color:var(--cor-fundo);
+    width: 100%;
+height: 70vh;
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 2px;
+}
+section{
+    background-color:white;
+text-align: left;
+width: 33%;
+height: 70%;
+}
+.p1{
+     margin: 10px;
+    text-align: left;
+}
+button{
+    height: 5vw;
+    width: 17vh;
+   margin: 2vh;
+   cursor: pointer;
+   font-size: 22px;
+}
+img{
+    width: 15vw;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+footer{
+    background-color:var(--fot-nav);
+    height: 10vh;
+} 
+}
+
+/* tablet*/
+@media(min-width:679px) and (max-width:1023px){
+header{
+    width: 100%;
+    height:20vh ;
+    background-color: var(--fot-nav);
+ 
+}
+ nav{
+    background-color: var(--fot-nav);
+    width: 100%;
+    height: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     flex-wrap: wrap;
+}
+   button{
+   width: 35vw;
+   height:5vh;
+   font-size: 4vw;
+   margin: 3px;
+   border-radius: 5px;
+   }
+   
+   main{
+    background-color:var(--cor-fundo);
+    width: 100vw;
+    height: 135vh;
+    display: block;
+   
+   }
+   section{
+
+   width: 98%;
+   height:45vh;
+   margin:2px;
+   background-color:white;
+   margin: 7px;
+   }
+   img{
+    width: 150px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+   }
+   footer{
+    background-color:var(--fot-nav);
+    width: 100%;
+    height: 10vh;
+   }
+   .p1{
+    margin: 20px;
+    text-align: left;
+    font-size: 3vw;
+   }
+} 
+/* celular  */
+@media(max-width:678px ){
+    nav{
+    background-color: var(--fot-nav);
+    width: 100%;
+    height: 30vh;
+   
+   }
+   button{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 28vw;
+    height: 6vh;
+    font-size: 6vw;
+   
+   }
+   main{
+    background-color: var(--cor-fundo);
+    width: 100%;
+    height: 175vh;
+    display: block;
+   gap: 3px;
+   }
+   section{
+    background-color:white;
+   width: 93vw;
+   height: 60vh;
+   margin: 3px;
+   display: block;
+   margin-left: auto;
+   margin-right: auto;
+   }
+   img{
+    width:100px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+   }
+   footer{
+    background-color: var(--fot-nav);
+    width: 100%;
+    height: 10vh;
+   }
+   .p1{
+    margin: 10px;
+    text-align: left;
+    font-size: 4vw;
+   }
+}
